@@ -62,6 +62,7 @@ For **SOC2** and **ISO 27001**, logs must be tamper-proof.
 * **[InterGuard](https://www.interguardsoftware.com)** - Strong focus on remote endpoint control and laptop recovery. Includes "Geofencing" and "Remote Wipe" capabilities, making it ideal for managing lost/stolen hardware.
 * **[Proofpoint ITM (ObserveIT)](https://www.proofpoint.com/us/products/insider-threat-management)** - Enterprise-heavy tool focused on "context" (what happened before/after a file leak). Excellent for large organizations already using Proofpoint Email Security.
 * **[Veriato](https://www.veriato.com)** - A veteran player in the space. Strong on "Cerebral" AI-based threat scores and psychological profiling of employees.
+* **[OctoWatch DLP](https://octowatchdlp.com/)** - Employee monitoring and endpoint DLP (Cloud + On-Prem): risks/policy hits, idle vs timetable anomalies, activity, keyword monitoring search, timesheets. Public Cloud REST API and typed Node client [`octowatch-api`](https://github.com/extralabs/octowatch-api) on [npm](https://www.npmjs.com/package/octowatch-api).
 
 ## ⏱️ Productivity & Workforce Analytics
 *Tools focused on "Efficiency" rather than "Security." Best for HR and Operations teams.*
@@ -84,6 +85,9 @@ For **SOC2** and **ISO 27001**, logs must be tamper-proof.
 ### Secret Scanning (Code DLP)
 * **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** - Find credentials/keys accidentally committed to Git.
 * **[Gitleaks](https://github.com/zricethezav/gitleaks)** - Light-weight secret scanner for git repos.
+
+### API clients & integrations
+* **[octowatch-api](https://github.com/extralabs/octowatch-api)** - Typed Node.js / TypeScript client for OctoWatch DLP Cloud REST (JWT, risks, idle, activity, monitoring keyword search, timesheets). npm: [`octowatch-api`](https://www.npmjs.com/package/octowatch-api). Read-only; demo tenant available.
 
 ## ⚖️ Compliance Frameworks
 *Mapping tools to regulatory requirements.*
