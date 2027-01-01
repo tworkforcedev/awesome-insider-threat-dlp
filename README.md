@@ -27,6 +27,7 @@ This repository catalogs tools, frameworks, and deployment scripts for managing 
 | **[Hubstaff](https://hubstaff.com)** | ⚠️ (Optional Screenshots) | ❌ | ❌ | Cloud (SaaS) | **Time Tracking / Payroll** |
 | **[Wazuh](https://wazuh.com)** | ❌ | ❌ | ✅ (Active Response) | Open Source | **SIEM / Log Analysis** |
 | **[Osquery](https://osquery.io)** | ❌ | ❌ | ❌ | Open Source | **Endpoint State Querying** |
+| **[AEGIS INFINITY Defense](https://mb-global-marketplace-commercial.pages.dev/producto-aegis.html?lang=en)** | ❌ | ❌ | ✅ (DLP-Guard PII/Secret Masking) | On-Prem (Windows x64) | **Local AI Governance & SOC** |
 
 > **Key:**
 > * **Visual Forensics:** Ability to replay a user's session (RDP-style) to see *exactly* what happened during an incident.
